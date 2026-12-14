@@ -1,5 +1,7 @@
 # RFSS Sudoku — Constraint Visualizer & Solver
 
+**[Open the live demo](https://rfss-sudoku.vercel.app/)**
+
 A browser-based project demo for editing Sudoku grids, inspecting constraints and replaying a solver's search. This completes the original prototype's input and solving flow while preserving the existing React source.
 
 ## Features
