@@ -31,7 +31,7 @@ Tests cover input validation, index-zero duplicates, solution validity and clue 
 
 ## Deployment
 
-Import this repository into Vercel. `vercel.json` disables framework detection, installation and building, and publishes `web` as static output. No environment variables are needed. GitHub pushes automatically redeploy once connected. Cloudflare Pages can also publish `web` without a build step.
+Import this repository into Vercel. `vercel.json` disables framework detection and dependency installation, runs a dependency-free JavaScript syntax check instead of the legacy React build, and publishes `web` as static output. No environment variables are needed. GitHub pushes automatically redeploy once connected. Cloudflare Pages can also publish `web` without a build step.
 
 ## Method and limits
 
